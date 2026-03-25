@@ -1,0 +1,6 @@
+source;share/pioneer3/hook/cmake_prefix_path.dsv
+source;share/pioneer3/hook/cmake_prefix_path.sh
+source;share/pioneer3/local_setup.bash
+source;share/pioneer3/local_setup.dsv
+source;share/pioneer3/local_setup.sh
+source;share/pioneer3/local_setup.zsh

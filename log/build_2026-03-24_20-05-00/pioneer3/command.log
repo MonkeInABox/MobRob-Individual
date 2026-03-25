@@ -1,0 +1,2 @@
+Invoking command in '/home/jeremy/Documents/Resources/build/pioneer3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jeremy/Documents/Resources/build/pioneer3 -- -j8 -l8
+Invoked command in '/home/jeremy/Documents/Resources/build/pioneer3' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jeremy/Documents/Resources/build/pioneer3 -- -j8 -l8

@@ -1,0 +1,13 @@
+[0.010s] Invoking command in '/home/jeremy/Documents/Resources/build/pioneer3': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jeremy/Documents/Resources/build/pioneer3 -- -j8 -l8
+[0.028s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.192s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.258s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:77 (message):
+[0.258s]   ament_target_dependencies() the passed package name 'tf' was not found
+[0.258s]   before
+[0.258s] Call Stack (most recent call first):
+[0.258s]   CMakeLists.txt:32 (ament_target_dependencies)
+[0.258s] 
+[0.258s] [0m
+[0.258s] -- Configuring incomplete, errors occurred!
+[0.260s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1
+[0.262s] Invoked command in '/home/jeremy/Documents/Resources/build/pioneer3' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/jeremy/Documents/Resources/build/pioneer3 -- -j8 -l8

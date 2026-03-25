@@ -1,0 +1,37 @@
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/jeremy/Documents/Resources/pioneer3/build/pioneer3
+-- Install configuration: ""
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/src
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/launch
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/launch/display.launch.py
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/launch/sdf.launch.py
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/rviz
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/rviz/config.rviz
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/ament_index/resource_index/package_run_dependencies/pioneer3
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/ament_index/resource_index/parent_prefix_path/pioneer3
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/environment/ament_prefix_path.sh
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/environment/path.sh
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/environment/path.dsv
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/local_setup.bash
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/local_setup.sh
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/local_setup.zsh
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/local_setup.dsv
+-- Installing: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/package.dsv
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/ament_index/resource_index/packages/pioneer3
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/cmake/pioneer3Config.cmake
+-- Up-to-date: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/cmake/pioneer3Config-version.cmake
+-- Installing: /home/jeremy/Documents/Resources/pioneer3/install/pioneer3/share/pioneer3/package.xml
